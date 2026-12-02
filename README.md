@@ -5,7 +5,6 @@
 
 <br/>
 
-[![Google Slides](https://img.shields.io/badge/VER_APRESENTAÇÃO-GOOGLE_SLIDES-F4B400?style=for-the-badge&logo=googleslides&logoColor=1E1E1E)](https://docs.google.com/presentation/d/1_ygAz0JdjaL8FSPTYJkfDB02jVpy38eZ_SnkPRB6DYo/edit?usp=sharing)
 [![Slides PDF](https://img.shields.io/badge/BAIXAR_SLIDES-PDF-D93025?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./apresentacao-facade-adapter.pdf)
 
 [![Categoria](https://img.shields.io/badge/CATEGORIA-PADRÕES_ESTRUTURAIS_(GoF)-E65100?style=for-the-badge&logo=diagramsdotnet&logoColor=white)](#5--a-revelação--ligação-com-os-padrões)
@@ -23,8 +22,7 @@ Este repositório reúne o material escrito e os slides do trabalho de **Storyte
 
 Em vez de apenas recitar definições técnicas, utilizamos uma única narrativa do cotidiano — **A Padaria & Cafeteria da Clara** — para demonstrar na prática qual problema cada padrão estrutural resolve, como a operação funciona *sem* e *com* os padrões e quais são seus limites em software real.
 
-- **Apresentação Online (Google Slides):** [Acessar slides da apresentação](https://docs.google.com/presentation/d/1_ygAz0JdjaL8FSPTYJkfDB02jVpy38eZ_SnkPRB6DYo/edit?usp=sharing)
-- **Versão para Entrega (PDF):** [`apresentacao-facade-adapter.pdf`](./apresentacao-facade-adapter.pdf)
+- **Apresentação Online:** [Acessar slides da apresentação](https://docs.google.com/presentation/d/1_ygAz0JdjaL8FSPTYJkfDB02jVpy38eZ_SnkPRB6DYo/edit?usp=sharing)
 
 ---
 
